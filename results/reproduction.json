@@ -1,0 +1,45 @@
+{
+  "device": "cpu",
+  "config": {
+    "trials": 60,
+    "max_steps": 48,
+    "execute": 3,
+    "step_size": 0.07,
+    "goal_radius": 0.085,
+    "flat_horizon": 12,
+    "high_horizon": 4,
+    "low_horizon": 6,
+    "macro_stride": 6,
+    "flat_samples": 1408,
+    "high_samples": 1536,
+    "low_samples": 512,
+    "iterations": 3,
+    "seed": 7
+  },
+  "paper_reference": {
+    "flat": 0.44,
+    "hierarchical": 0.83
+  },
+  "flat": {
+    "success_rate": 0.4333333373069763,
+    "successes": 26,
+    "trials": 60,
+    "mean_steps": 13.807692527770996,
+    "seconds": 1.4444902499963064,
+    "model_steps_per_plan": 50688
+  },
+  "hierarchical": {
+    "success_rate": 0.8333333134651184,
+    "successes": 50,
+    "trials": 60,
+    "mean_steps": 10.65999984741211,
+    "seconds": 1.3877862090012059,
+    "model_steps_per_plan": 27648
+  },
+  "absolute_error_from_paper": {
+    "flat": 0.006666662693023684,
+    "hierarchical": 0.003333313465118448
+  },
+  "success_rate_gain": 0.3999999761581421,
+  "planning_model_step_ratio": 0.5454545454545454
+}

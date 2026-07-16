@@ -1,0 +1,62 @@
+{
+  "scope": "released-checkpoint runtime audit; smoke tests are not paper metrics",
+  "environment": {
+    "cloud": "Google Compute Engine",
+    "gpu": "Tesla T4 15360 MiB",
+    "torch": "2.5.1+cu124",
+    "python": "3.10"
+  },
+  "hierarchy_smoke": {
+    "checkpoint_loaded": true,
+    "online_mujoco_rendering": true,
+    "environment_steps": 12,
+    "environments": 2,
+    "elapsed_seconds": 3.387084722518921,
+    "planner": {
+      "low_samples": 32,
+      "low_horizon": 3,
+      "high_samples": 32,
+      "high_horizon": 3
+    },
+    "success_rate": 0.0,
+    "metric_valid": false,
+    "tolerated_posterior_keys": [
+      "level2.predictor.posterior_model.mu_ln.weight",
+      "level2.predictor.posterior_model.mu_ln.bias"
+    ]
+  },
+  "flat_smoke": {
+    "checkpoint_loaded": true,
+    "online_mujoco_rendering": true,
+    "environment_steps": 12,
+    "environments": 2,
+    "elapsed_seconds": 2.820551633834839,
+    "planner": {
+      "samples": 32,
+      "horizon": 4
+    },
+    "success_rate": 0.0,
+    "metric_valid": false,
+    "tolerated_posterior_keys": []
+  },
+  "paper_scale_hierarchy_timing": {
+    "environments": 1,
+    "hierarchical_steps": 1,
+    "final_transition_steps": 15,
+    "hierarchical_step_seconds": 26.6,
+    "latent_bounds_applied": false,
+    "purpose": "runtime estimate only",
+    "planner": {
+      "low_samples": 1000,
+      "low_horizon": 50,
+      "high_samples": 4000,
+      "high_horizon": 47
+    }
+  },
+  "full_hard_evaluation": {
+    "executed": false,
+    "environments": 40,
+    "steps_per_environment": 500,
+    "estimated_t4_gpu_hours": 35.0
+  }
+}
